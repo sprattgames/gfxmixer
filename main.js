@@ -170,6 +170,13 @@ const allSprites = [{
         [3, 4, 14, 6, false, 36, 64, false, false],
     ]
 }, {
+    name: "P-Balloon",
+    category: "forest",
+    slot3: "GFX02",
+    displayTiles: [
+        [3, 0, 4, 6, false, 44, 56, false, false],
+    ]
+},  {
     name: "Cheep Cheep",
     category: "water",
     slot2: "GFX13",
@@ -466,12 +473,20 @@ const allSprites = [{
 }, {
     name: "Boss Fireball",
     category: "boss",
-    slot3: "GFX24",
+    slot2: "GFX24",
     displayTiles: [
-        [3, 2, 10, 4, false, 48, 44, false, false],
-        [3, 2, 12, 4, false, 64, 44, false, false],
-        [3, 2, 10, 6, false, 48, 68, false, false],
-        [3, 2, 12, 6, false, 64, 68, false, false],
+        [2, 2, 10, 4, false, 48, 44, false, false],
+        [2, 2, 12, 4, false, 64, 44, false, false],
+        [2, 2, 10, 6, false, 48, 68, false, false],
+        [2, 2, 12, 6, false, 64, 68, false, false],
+    ]
+},  {
+    name: "Bowser Fire",
+    category: "boss",
+    slot2: "GFX24",
+    displayTiles: [
+        [2, 2, 10, 2, false, 40, 0, false, false],
+        [2, 2, 12, 2, false, 64, 0, false, false],
     ]
 }, {
     name: "Urchin",
@@ -753,21 +768,21 @@ const allSprites = [{
 }, {
     name: "Flattened Switch Palace Switch",
     category: "misc",
-    slot3: "GFX0D",
+    slot2: "GFX0D",
     displayTiles: [
-        [3, 0, 0, 1, true, 48, 64, false, false],
-        [3, 0, 1, 1, true, 56, 64, false, false],
-        [3, 0, 1, 1, true, 64, 64, true, false],
-        [3, 0, 0, 1, true, 72, 64, true, false],
-        [3, 5, 0, 0, true, 48, 56, false, false],
-        [3, 5, 1, 0, true, 56, 56, false, false],
-        [3, 5, 1, 0, true, 64, 56, true, false],
-        [3, 5, 0, 0, true, 72, 56, true, false]
+        [2, 0, 0, 1, true, 48, 64, false, false],
+        [2, 0, 1, 1, true, 56, 64, false, false],
+        [2, 0, 1, 1, true, 64, 64, true, false],
+        [2, 0, 0, 1, true, 72, 64, true, false],
+        [2, 5, 0, 0, true, 48, 56, false, false],
+        [2, 5, 1, 0, true, 56, 56, false, false],
+        [2, 5, 1, 0, true, 64, 56, true, false],
+        [2, 5, 0, 0, true, 72, 56, true, false]
     ]
 }, {
     name: "Switch Palace Blocks Message",
     category: "misc",
-    slot2: "GFX14",
+    slot3: "GFX14",
     displayTiles: [
         [2, 5, 7, 2, true, 72, 56, false, false],
         [2, 5, 7, 2, true, 80, 56, true, false],
@@ -1029,10 +1044,11 @@ const allSprites = [{
     category: "misc",
     slot3: "GFX0F",
     displayTiles: [
-        [3, 2, 0, 5, true, 52, 52, false, false],
-        [3, 3, 1, 5, true, 68, 52, false, false],
-        [3, 4, 2, 5, true, 52, 68, false, false],
-        [3, 5, 3, 5, true, 68, 68, false, false],
+        [3, 2, 0, 5, true, 0, 0, false, false],
+        [3, 3, 1, 5, true, 12, 0, false, false],
+        [3, 4, 2, 5, true, 24, 0, false, false],
+        [3, 5, 3, 5, true, 36, 0, false, false],
+        [3, 2, 11, 1, true, 48, 0, false, false],
     ]
 }, {
     name: "Yoshi's House Fireplace",
@@ -1048,6 +1064,22 @@ const allSprites = [{
     ]
 }, {
     name: "Ghost House Exit Door",
+    category: "misc",
+    slot3: "GFX0F",
+    displayTiles: [
+        [3, 7, 12, 1, false, 16, 32, false, false],
+        [3, 7, 14, 1, false, 32, 32, false, false],
+        [3, 7, 0, 2, false, 0, 56, false, false],
+        [3, 7, 0, 3, false, 0, 64, false, false],
+        [3, 7, 0, 3, false, 0, 80, false, true],
+        [3, 7, 0, 2, false, 0, 88, false, true],
+        [3, 7, 0, 2, false, 48, 56, true, false],
+        [3, 7, 0, 3, false, 48, 64, true, false],
+        [3, 7, 0, 3, false, 48, 80, true, true],
+        [3, 7, 0, 2, false, 48, 88, true, true],
+    ]
+}, {
+    name: "Intro Ghost House Door",
     category: "misc",
     slot3: "GFX0F",
     displayTiles: [
@@ -1075,6 +1107,39 @@ const allSprites = [{
         [3, 7, 2, 2, false, 104, 40, false, false],
         [3, 7, 2, 3, false, 104, 64, false, true],
         [3, 7, 2, 2, false, 104, 72, false, true],
+    ]
+},  {
+    name: "Intro \"No Yoshi\" Sign",
+    category: "misc",
+    slot3: "GFX0F",
+    displayTiles: [
+        [3, 4, 7, 2, false, 0, 0, false, false],
+        [3, 4, 7, 4, false, 0, 16, false, false],
+        [3, 4, 7, 4, false, 16, 0, true, true],
+        [3, 4, 7, 2, false, 16, 16, true, true],
+        [3, 4, 9, 2, false, 8, 32, false, false],
+        [3, 4, 9, 4, false, 8, 48, false, false],
+        [3, 4, 9, 4, false, 8, 56, false, false],
+
+        [3, 5, 0, 6, false, 8, 8, false, false],
+    ]
+},   {
+    name: "Intro Castle Door",
+    category: "misc",
+    slot3: "GFX0F",
+    displayTiles: [
+        [3, 0, 5, 2, false, 0, 0, false, false],
+        [3, 0, 5, 2, false, 16, 0, false, false],
+        [3, 0, 5, 2, false, 24, 0, false, false],
+        [3, 0, 5, 2, false, 0, 16, false, false],
+        [3, 0, 5, 2, false, 16, 16, false, false],
+        [3, 0, 5, 2, false, 24, 16, false, false],
+        [3, 0, 5, 2, false, 0, 32, false, false],
+        [3, 0, 5, 2, false, 16, 32, false, false],
+        [3, 0, 5, 2, false, 24, 32, false, false],
+        [3, 0, 5, 2, false, 0, 48, false, false],
+        [3, 0, 5, 2, false, 16, 48, false, false],
+        [3, 0, 5, 2, false, 24, 48, false, false],
     ]
 }, {
     name: "Mushroom Platforms",
@@ -1115,14 +1180,24 @@ const allSprites = [{
     category: "pokey",
     slot3: "GFX09",
     displayTiles: [
-        [3, 5, 14, 4, false, 48, 68, false, false],
-        [3, 5, 14, 4, false, 64, 68, true, false],
-        [3, 4, 2, 6, true, 56, 68, false, false],
-        [3, 4, 3, 6, true, 64, 68, false, false],
-        [3, 4, 6, 2, true, 52, 40, false, false],
-        [3, 4, 6, 3, true, 68, 40, false, false],
-        [3, 4, 6, 2, true, 80, 48, false, false],
-        [3, 4, 6, 3, true, 40, 48, false, false],
+        [3, 5, 14, 4, false, 16, 68, false, false],
+        [3, 5, 14, 4, false, 32, 68, true, false],
+        [3, 4, 14, 0, true, 24, 68, false, false],
+        [3, 4, 15, 0, true, 32, 68, false, false],
+
+        [3, 5, 14, 4, false, 52, 68, false, false],
+        [3, 5, 14, 4, false, 68, 68, true, false],
+        [3, 4, 14, 1, true, 60, 68, false, false],
+        [3, 4, 15, 1, true, 68, 68, false, false],
+
+        [3, 5, 14, 4, false, 88, 68, false, false],
+        [3, 5, 14, 4, false, 104, 68, true, false],
+        [3, 4, 2, 6, true, 96, 68, false, false],
+        [3, 4, 3, 6, true, 104, 68, false, false],
+        [3, 4, 6, 2, true, 92, 40, false, false],
+        [3, 4, 6, 3, true, 108, 40, false, false],
+        [3, 4, 6, 2, true, 120, 48, false, false],
+        [3, 4, 6, 3, true, 80, 48, false, false],
     ]
 }, {
     name: "Lightning Bolt",
